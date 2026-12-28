@@ -100,7 +100,7 @@ canvas{width:100%;display:block}
 /* labels sit at pixel positions of the 2000 px wide photo; --t is the first row of it on show, --h the number of rows */
 .photo{--t:0;--h:1500;position:relative;aspect-ratio:2000/var(--h);container-type:inline-size;overflow:hidden}
 .photo img{position:absolute;left:0;top:calc(var(--t)*-.05cqw);width:100%;height:auto}
-.photo{border-radius:6px}.views{display:grid;gap:28px 24px;padding-top:24px}.views figcaption{margin-top:12px}@media(min-width:760px){.views{grid-template-columns:1fr 1fr}}
+.photo{border-radius:6px}.views{display:grid;gap:28px 24px;padding-top:24px}.views figcaption{margin-top:12px}
 .tag{position:absolute;left:calc(var(--x)*.05cqw);top:calc((var(--y) + var(--l) - var(--t))*.05cqw);transform:translateX(-50%);padding:4px 10px;border-radius:4px;background:#0a1120e6;color:#fff;font:600 14px/1.3 "Libre Franklin",Arial,sans-serif;white-space:nowrap}
 @container (max-width:348px){.tag{font-size:12px;padding:3px 6px}}
 .tag.up{top:calc((var(--y) - var(--l) - var(--t))*.05cqw);transform:translate(-50%,-100%)}
